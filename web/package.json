@@ -1,0 +1,20 @@
+{
+  "name": "a2a-web",
+  "private": true,
+  "scripts": {
+    "dev:remote": "webpack serve --env app=remote",
+    "dev:shell": "webpack serve --env app=shell",
+    "build": "webpack --env app=remote && webpack --env app=shell"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "esbuild-loader": "^4.5.0",
+    "html-webpack-plugin": "^5.6.8",
+    "webpack": "^5.114.4",
+    "webpack-cli": "^8.0.0",
+    "webpack-dev-server": "^6.4.1"
+  }
+}

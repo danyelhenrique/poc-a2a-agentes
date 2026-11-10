@@ -1,0 +1,1 @@
+{"name":"a2a-agentes","private":true,"type":"module","scripts":{"gateway": "tsx src/gateway.ts", "start": "tsx src/main.ts", "test":"tsx --test test/a2a.test.ts","typecheck":"tsc --noEmit -p ."},"devDependencies":{"@types/node":"^26.6.12","tsx":"^4.23.16","typescript":"^5.9.3"}}
